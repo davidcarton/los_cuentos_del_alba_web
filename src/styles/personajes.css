@@ -1,0 +1,282 @@
+.grupo__intro {
+  max-width: 38rem;
+  margin-top: 0.8rem;
+  color: var(--ceniza);
+}
+
+.grupo__divisor {
+  margin-bottom: 3.5rem;
+}
+
+.grupo__rejilla {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.2rem;
+}
+
+.grupo__rejilla--tres {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.grupo__rejilla--una {
+  grid-template-columns: minmax(0, 40rem);
+}
+
+.ficha-personaje--ancha {
+  aspect-ratio: 3 / 2;
+}
+
+.ficha-personaje--ancha img {
+  object-position: 50% 40%;
+}
+
+.ficha-personaje {
+  position: relative;
+  display: block;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  text-decoration: none;
+  background: var(--piedra);
+  border: 1px solid var(--oro-viejo);
+  outline-offset: 4px;
+  transition: border-color 0.25s;
+}
+
+.ficha-personaje:hover {
+  border-color: var(--oro-claro);
+}
+
+.ficha-personaje img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.ficha-personaje::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgb(7 6 8 / 0.92) 0%, rgb(7 6 8 / 0) 48%);
+}
+
+.ficha-personaje__texto {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 1.2rem 1.1rem;
+}
+
+.ficha-personaje__nombre {
+  font-family: var(--f-titulo);
+  font-size: 1.45rem;
+  line-height: 1.15;
+  color: var(--luz);
+}
+
+.ficha-personaje--grande .ficha-personaje__nombre {
+  font-size: 1.9rem;
+}
+
+.ficha-personaje__apodo {
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--oro-claro);
+}
+
+/* Página de personaje */
+.personaje__interior {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 3rem clamp(2rem, 6vw, 5rem);
+  align-items: start;
+  padding: calc(var(--nav-alto) + 3rem) var(--gutter) 4rem;
+}
+
+.personaje__retrato {
+  position: sticky;
+  top: calc(var(--nav-alto) + 1.5rem);
+}
+
+.personaje__retrato .marco {
+  padding: 0.9rem;
+}
+
+.personaje__retrato img {
+  width: 100%;
+  height: auto;
+}
+
+.personaje__texto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  max-width: 38rem;
+  font-size: 1.1rem;
+  color: var(--pergamino);
+}
+
+.personaje__volver {
+  align-self: flex-start;
+  font-size: 0.95rem;
+}
+
+.personaje__nombre {
+  font-size: clamp(2.4rem, 1.4rem + 4vw, 4rem);
+}
+
+.personaje__apodo {
+  margin-top: -0.6rem;
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--oro-claro);
+}
+
+.personaje__divisor {
+  margin: 0.4rem auto 0.4rem 0;
+}
+
+.personaje__individuos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.personaje__individuos li {
+  padding-left: 1rem;
+  border-left: 2px solid var(--oro-viejo);
+}
+
+.personaje__individuos strong {
+  display: block;
+  font-family: var(--f-titulo);
+  font-weight: 400;
+  color: var(--oro-claro);
+}
+
+.personaje__cita {
+  padding: 0.4rem 0 0.4rem 1.3rem;
+  border-left: 2px solid var(--oro);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.55;
+  color: var(--luz);
+}
+
+.personaje__cita footer {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  font-style: normal;
+  color: var(--ceniza);
+}
+
+.personaje__datos {
+  margin-top: 0.8rem;
+  border-top: 1px solid rgb(138 106 42 / 0.45);
+}
+
+.personaje__datos div {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 0.3rem 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgb(138 106 42 / 0.3);
+  font-size: 1rem;
+}
+
+.personaje__datos dt {
+  font-family: var(--f-titulo);
+  color: var(--oro-claro);
+}
+
+.personaje__vecinos {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem var(--gutter);
+  border-top: 1px solid rgb(138 106 42 / 0.4);
+}
+
+.personaje__vecinos a {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--f-titulo);
+  font-size: 1.35rem;
+  text-decoration: none;
+  color: var(--luz);
+}
+
+.personaje__vecinos a:hover {
+  color: var(--oro-claro);
+}
+
+.personaje__vecinos span {
+  font-family: var(--f-texto);
+  font-size: 0.85rem;
+  color: var(--ceniza);
+}
+
+.personaje__vecino--der {
+  text-align: right;
+}
+
+.personaje__cta {
+  background: var(--piedra);
+  border-top: 1px solid rgb(138 106 42 / 0.4);
+}
+
+.personaje__cta .contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.8rem;
+  text-align: center;
+}
+
+.personaje__cta .compra {
+  justify-content: center;
+}
+
+@media (max-width: 62rem) {
+  .grupo__rejilla {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 52rem) {
+  .grupo__rejilla,
+  .grupo__rejilla--tres {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .grupo__rejilla--una {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ficha-personaje__nombre,
+  .ficha-personaje--grande .ficha-personaje__nombre {
+    font-size: 1.2rem;
+  }
+
+  .personaje__interior {
+    grid-template-columns: 1fr;
+  }
+
+  .personaje__retrato {
+    position: static;
+    width: min(78%, 22rem);
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 34rem) {
+  .personaje__datos div {
+    grid-template-columns: 1fr;
+  }
+}

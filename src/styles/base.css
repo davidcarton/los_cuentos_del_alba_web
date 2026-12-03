@@ -1,0 +1,240 @@
+@import "@fontsource-variable/literata/opsz.css";
+@import "@fontsource-variable/literata/opsz-italic.css";
+@import "@fontsource/marcellus/latin-400.css";
+@import "@fontsource/marcellus/latin-ext-400.css";
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--noche) url("../assets/ui/fondo-piedra.jpg") 0 0 / 768px auto;
+  color: var(--luz);
+  font-family: var(--f-texto);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+}
+
+/* Grano de papel muy sutil sobre toda la página */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .7 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--f-titulo);
+  font-weight: 400;
+  line-height: 1.12;
+  color: var(--luz);
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+blockquote,
+figure,
+dl,
+dd {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--oro-claro);
+  outline-offset: 3px;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: var(--ancho);
+  margin-inline: auto;
+}
+
+.solo-lector {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Botones: marco PNG con alfa (9 cortes). El texto sigue siendo texto. */
+.btn {
+  --marco: 24px;
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.9rem;
+  font-family: var(--f-titulo);
+  font-size: 1.02rem;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  text-decoration: none;
+  text-shadow: 0 1px 1px rgb(0 0 0 / 0.7);
+  cursor: pointer;
+  background: none;
+  border: var(--marco) solid transparent;
+  border-image-slice: 110 fill;
+  border-image-width: var(--marco);
+  border-image-repeat: stretch;
+  filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.45));
+  transition:
+    color 0.25s,
+    transform 0.25s;
+}
+
+/* Capa de reposo -> hover: se funde por opacidad, sin parpadeo de carga */
+.btn::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: calc(-1 * var(--marco));
+  border: var(--marco) solid transparent;
+  border-image-slice: 110 fill;
+  border-image-width: var(--marco);
+  border-image-repeat: stretch;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+
+.btn:hover::after,
+.btn:focus-visible::after {
+  opacity: 1;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--principal {
+  color: var(--oro-claro);
+  border-image-source: url("../assets/ui/boton-principal-normal.png");
+}
+
+.btn--principal::after {
+  border-image-source: url("../assets/ui/boton-principal-hover.png");
+}
+
+.btn--principal:hover {
+  color: #fff6dc;
+}
+
+.btn--secundario {
+  color: var(--oro-claro);
+  border-image-source: url("../assets/ui/boton-secundario-normal.png");
+}
+
+.btn--secundario::after {
+  border-image-source: url("../assets/ui/boton-secundario-hover.png");
+}
+
+.btn--secundario:hover {
+  color: #fff6dc;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.enlace {
+  color: var(--oro-claro);
+  text-decoration-color: var(--oro-viejo);
+  text-underline-offset: 0.2em;
+}
+
+.enlace:hover {
+  text-decoration-color: var(--oro-claro);
+}
+
+.compra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+/* Cabecera común de las páginas interiores */
+.pagina__cabecera {
+  padding: calc(var(--nav-alto) + 3.5rem) var(--gutter) 3rem;
+  text-align: center;
+  background:
+    radial-gradient(60% 90% at 50% 0%, rgb(217 167 67 / 0.14), transparent 70%),
+    var(--noche);
+}
+
+.pagina__titulo {
+  margin-top: 1rem;
+  font-size: clamp(2.4rem, 1.4rem + 4vw, 4.2rem);
+}
+
+.pagina__intro {
+  max-width: 38rem;
+  margin: 1.1rem auto 0;
+  color: var(--ceniza);
+  font-size: 1.1rem;
+}
+
+.seccion {
+  padding: clamp(3.5rem, 8vw, 6rem) var(--gutter);
+}
+
+.seccion__titulo {
+  font-size: clamp(1.8rem, 1.2rem + 2.2vw, 2.7rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
+}

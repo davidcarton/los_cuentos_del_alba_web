@@ -1,0 +1,32 @@
+:root {
+  /* Noche y piedra */
+  --noche: #0d0c10;
+  --noche-hondo: #070608;
+  --piedra: #17141b;
+  --bronce: #241c14;
+
+  /* Oro y brasa */
+  --oro: #d9a743;
+  --oro-claro: #f2d58f;
+  --oro-viejo: #8a6a2a;
+  --carmesi: #9a2f27;
+  --carmesi-hondo: #3f1311;
+
+  /* Pergamino */
+  --pergamino: #eadfc3;
+  --pergamino-osc: #d3c39b;
+  --tinta: #1d1710;
+
+  /* Texto */
+  --luz: #f3ead3;
+  --ceniza: #a99f8e;
+
+  --f-titulo: "Marcellus", Georgia, serif;
+  --f-texto: "Literata Variable", Georgia, serif;
+
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --ancho: 72rem;
+  --ancho-texto: 40rem;
+  --nav-alto: 4.5rem;
+  --corte: 9px;
+}

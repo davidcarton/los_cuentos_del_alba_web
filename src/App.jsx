@@ -1,13 +1,11 @@
-import { HashRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate, useParams } from "react-router-dom";
 import Layout from "./components/Layout";
 import Inicio from "./pages/Inicio";
-import Mundo from "./pages/Mundo";
-import CodicePage from "./pages/CodicePage";
-import Heroes from "./pages/Heroes";
-import Arkenor from "./pages/Arkenor";
-import Meibel from "./pages/Meibel";
-import Pirocles from "./pages/Pirocles";
-import Vigilia from "./pages/Vigilia";
+import ElLibro from "./pages/ElLibro";
+import Personajes from "./pages/Personajes";
+import Personaje from "./pages/Personaje";
+import TerraOblita from "./pages/TerraOblita";
+import Lectura from "./pages/Lectura";
 import NotFound from "./pages/NotFound";
 
 function App() {
@@ -16,18 +14,31 @@ function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Inicio />} />
-          <Route path="/mundo" element={<Mundo />} />
-          <Route path="/codice" element={<CodicePage />} />
-          <Route path="/heroes" element={<Heroes />} />
-          <Route path="/heroes/arkenor" element={<Arkenor />} />
-          <Route path="/heroes/meibel" element={<Meibel />} />
-          <Route path="/heroes/pirocles" element={<Pirocles />} />
-          <Route path="/vigilia" element={<Vigilia />} />
+          <Route path="/el-libro" element={<ElLibro />} />
+          <Route path="/personajes" element={<Personajes />} />
+          <Route path="/personajes/:id" element={<Personaje />} />
+          <Route path="/terra-oblita" element={<TerraOblita />} />
+          <Route path="/leer" element={<Lectura />} />
+
+          {/* Direcciones de versiones anteriores */}
+          <Route path="/primeras-paginas" element={<Navigate to="/leer" replace />} />
+          <Route path="/despues-de-leer" element={<Navigate to="/personajes" replace />} />
+          <Route path="/mundo" element={<Navigate to="/terra-oblita" replace />} />
+          <Route path="/codice" element={<Navigate to="/terra-oblita" replace />} />
+          <Route path="/heroes" element={<Navigate to="/personajes" replace />} />
+          <Route path="/heroes/:id" element={<HeroeAntiguo />} />
+          <Route path="/vigilia" element={<Navigate to="/" replace />} />
+
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </HashRouter>
   );
+}
+
+function HeroeAntiguo() {
+  const { id } = useParams();
+  return <Navigate to={`/personajes/${id}`} replace />;
 }
 
 export default App;

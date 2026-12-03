@@ -1,24 +1,19 @@
 import { Link } from "react-router-dom";
-import GoldRule from "../components/GoldRule";
-import Reveal from "../components/Reveal";
-import SectionTag from "../components/SectionTag";
-import "../styles/NotFound.css";
+import { Simbolo } from "../components/Simbolo";
 
 function NotFound() {
   return (
-    <section className="not-found">
-      <Reveal as="div" className="not-found-inner">
-        <SectionTag>Sendero perdido</SectionTag>
-        <h1 className="not-found-titulo">La bruma cubre este camino</h1>
-        <GoldRule compact />
-        <p className="not-found-texto">
-          No hay registro de este lugar en el Códice de Terra Oblita. Quizá
-          la Sombra borró la señal, o quizá nunca existió un sendero aquí.
-        </p>
-        <Link to="/" className="btn btn-gold">
-          ← Volver al Alba
+    <section className="pagina__cabecera" style={{ minHeight: "70vh" }}>
+      <Simbolo tam="medio" className="simbolo--404" />
+      <h1 className="pagina__titulo">Esta página no existe</h1>
+      <p className="pagina__intro">
+        Esa dirección no lleva a ninguna parte. Prueba desde el inicio.
+      </p>
+      <p style={{ marginTop: "2rem" }}>
+        <Link to="/" className="btn btn--principal">
+          Volver al inicio
         </Link>
-      </Reveal>
+      </p>
     </section>
   );
 }

@@ -1,43 +1,59 @@
-# Los Cuentos del Alba — Web
+# Los Cuentos del Alba — Web (referencia del proyecto)
 
-Web promocional de la novela de fantasía épica *Los Cuentos del Alba — Guardianes del Alba* (mundo: Terra Oblita). Objetivo: presentar el mundo, el Códice y los tres Guardianes, y captar correos para "La Vigilia".
+Web del libro ya publicado. **Objetivo: que el visitante compre** (Amazon, tapa blanda o tapa dura). **Regla de contenido: nada de protagonistas ni giros en la parte pública**; eso vive detrás de la puerta "Después de leer".
 
 ## Stack y despliegue
 
-- React 19 + Vite 7, `react-router-dom` 7 (**HashRouter**), `framer-motion` para transiciones. Sin TypeScript, sin Tailwind.
+- React 19 + Vite 7, `react-router-dom` 7 (**HashRouter**). Sin TypeScript, sin Tailwind, sin librerías de animación.
 - `vite.config.js` fija `base: "/los_cuentos_del_alba_web/"`.
-- Despliegue: GitHub Pages por GitHub Actions (`.github/workflows/deploy.yml`) en cada push a `main`; publica `dist/`. Remoto: `git@github.com:davidcarton/los_cuentos_del_alba_web.git`.
-- Desarrollo: `npm run dev`, `npm run build`, `npm run lint`.
+- Despliegue: GitHub Pages por Actions (`.github/workflows/deploy.yml`) en cada push a `main`. Remoto: `git@github.com:davidcarton/los_cuentos_del_alba_web.git`.
+- Comandos: `npm run dev`, `npm run lint`, `npm run build`.
 
 ## Rutas (`src/App.jsx`)
 
-Todas cuelgan de `Layout` (NavBar + `PageTransition` con brasas + Footer).
+Todas cuelgan de `Layout` (NavBar con pestañas + `<Outlet/>` + Footer).
 
-| Ruta | Página | Componente |
+| Ruta | Página | Contenido |
 | --- | --- | --- |
-| `/` | `Inicio` | `Hero` |
-| `/mundo` | `Mundo` | `ElMundo` |
-| `/codice` | `CodicePage` | `Codice` (pestañas: La Luz, La Sombra, Los Pueblos, Razas; datos en la constante `CAPITULOS`) |
-| `/heroes` | `Heroes` | `LosPersonajes` |
-| `/heroes/arkenor`, `/meibel`, `/pirocles` | fichas de personaje | comparten `PaginaPersonaje.css` |
-| `/vigilia` | `Vigilia` | `BoletinAlba` (formulario de correo) |
-| `*` | `NotFound` | |
+| `/` | `Inicio` | Hero con portada y compra, cuatro puertas a las pestañas, texto de contraportada, ediciones, boletín (si está configurado) |
+| `/el-libro` | `ElLibro` | "De qué trata" (sinopsis sin spoilers), temas, cómo se cuenta, las 5 ilustraciones a lápiz de la tapa dura, ficha con ISBN |
+| `/personajes` | `Personajes` | Tarjetas por grupos, con la imagen de referencia de cada personaje |
+| `/personajes/:id` | `Personaje` | Retrato grande, descripción, datos y anterior/siguiente |
+| `/terra-oblita` | `TerraOblita` | La Luz, la Sombra (con sus criaturas ilustradas), pueblos, razas, horas del día |
+| `/leer` | `Lectura` | Prólogo y capítulo I (`src/data/primeras-paginas.json`) |
 
-Las páginas son envoltorios finos: la lógica y el contenido viven en `src/components/`.
+Redirecciones por enlaces antiguos: `/primeras-paginas`→`/leer`, `/despues-de-leer`→`/personajes`, `/mundo` y `/codice`→`/terra-oblita`, `/heroes` y `/heroes/:id`→`/personajes`, `/vigilia`→`/`.
 
-## Estilos
+**Regla de contenido:** todo lo público debe poder leerse sin destripar. Las fichas de personaje cuentan quiénes son y cómo son, nunca qué les pasa (ni muertes, ni giros, ni la identidad del anciano narrador).
 
-- Un `.css` por componente en `src/styles/`, más `global.css` (reset, `.reveal`, `.spotlight-card`, `.ornate-frame`, foco) y `variables.css`.
-- Marca (conservar): paleta oro/ascua sobre negro (`--gold`, `--ember`, `--ink`, `--parch`…) y tipografías Uncial Antiqua (títulos), Cinzel (UI) y EB Garamond (cuerpo), cargadas desde Google Fonts en `variables.css`.
-- Hooks: `useReveal` (revelado al hacer scroll) y `useSpotlight` (halo bajo el cursor en tarjetas).
+## Datos
 
-## Pendientes conocidos
+- `src/data/libro.js`: `LIBRO` (título, autor, páginas, formatos con ISBN y URL de Amazon) y `CITAS` (frases literales del cap. I).
+- `src/data/personajes.js`: `GRUPOS` y `PERSONAJES` (nombre, apodo, texto, datos, imagen). Las imágenes salen de `src/assets/img/<id>.jpg` (900 px) y `<id>-sm.jpg` (480 px) vía `src/data/imagenes.js`.
+- `src/data/mundo.js`: `CODICE` (paráfrasis fiel del canon v3, con imágenes de criaturas) y `HORAS`.
+- `src/data/primeras-paginas.json`: bloques `{ t: "h" | "p", x: texto }`. Si cambia el manuscrito, regenerar.
+- Origen de las imágenes: `D:\David\Los Cuentos del Alba\referencias visuales` (personajes y criaturas), `ilustraciones` (láminas a lápiz) y `Otros\Contraportada_KDP.png` (los cuatro niños).
 
-- `BoletinAlba.jsx`: el envío es simulado (`setTimeout`), hay un `TODO` para conectar Formspree/Mailchimp/Brevo antes de publicar de verdad.
-- `README.md` sigue siendo la plantilla de Vite.
-- Los botones "Volver" de las fichas de personaje llevan `style` inline; debería ir a CSS.
-- Auditoría de diseño del 2026-11-18 (Hallmark, solo lectura, no se aplicó nada): 110 FAIL / 3 REFLEX / 15 WARN del linter. Lo principal: texto con degradado en el título del hero, etiquetas en mayúsculas con tracking, `transition: all` en 3 sitios, 83 colores literales fuera de tokens, `.reveal` oculto sin JavaScript, `overflow-x: hidden` en `body`, `100vh` en el hero, sin estilo `:disabled` en el botón de envío, rayas "—" en el copy. Decisión del usuario: dejarlo, no rediseñar por ahora.
+## Diseño ("fantasía épica")
 
-## Grafo de código
+- Tokens en `src/styles/tokens.css`: `--noche`, `--piedra`, `--oro`, `--oro-claro`, `--oro-viejo`, `--carmesi`, `--pergamino`, `--tinta`. Títulos en Marcellus, texto en Literata Variable.
+- Logotipo (`src/components/Simbolo.jsx`): el símbolo que creó el autor para los Guardianes (espada, alas en forma de llama y círculo solar, que representa el Sol, es decir, la Luz). El libro no lo menciona, así que la web lo usa solo como logotipo y no lo explica en ningún texto. Imágenes con alfa en `src/assets/ui/simbolo-*` (se generaron a partir de su imagen original, con el fondo negro recortado). Se usa en la barra, el pie, la página 404, los iconos (`public/favicon-*.png`, `apple-touch-icon.png`) y `og.jpg`.
+- Adornos en SVG (`src/components/Ornamentos.jsx`): `Divisor` (raya con rombo) y `Marco` con esquinas de filigrana. Botones con marco PNG de 9 cortes (`.btn`).
+- Guía de revisión contra el aspecto de «hecho por IA», en diseño y en texto: `docs/CRITERIOS_ANTI_IA.md`.
+- Un `.css` por zona; `base.css` lleva reset, botones, foco y `prefers-reduced-motion`.
+- Se evita deliberadamente: texto con degradado, tarjetas de cristal, brasas, etiquetas en mayúsculas, animaciones de entrada por sección. Solo hay un momento animado: la cabecera al cargar.
+- Rejilla: el relleno horizontal (`--gutter`) va en el contenedor exterior; `.contenedor` solo limita el ancho.
+- En Windows las mayúsculas no distinguen archivos: no crear hojas de estilo que solo difieran del nombre de otra por mayúsculas.
 
-`graphify-out/` (98 nodos, 168 aristas, 10 comunidades), generado con `graphify extract . --code-only`. Las comunidades están sin nombrar ("Community N") porque el etiquetado por LLM falló con la clave de OpenRouter. Actualizar con `graphify update .` tras tocar código.
+## SEO
+
+`index.html` lleva canonical, Open Graph y Twitter con URL absoluta (`public/og.jpg`) y JSON-LD `Book` con ambos ISBN y enlaces de Amazon.
+
+## Pendientes
+
+- Boletín: elegir proveedor (Formspree o Brevo), definir `VITE_BOLETIN_URL` en el workflow y añadir texto de privacidad (RGPD).
+- Sección "El autor": aplazada por decisión del autor.
+- Reseñas: no se muestran hasta que haya reseñas reales y citables.
+- Mapa y más ilustraciones del mundo: en espera.
+- Personajes sin imagen de referencia (Itheron, Helia, Orvath, Balira, Mordec…) no tienen ficha todavía.
+- `graphify-out/` quedó obsoleto; regenerar con `graphify update .` o borrar.

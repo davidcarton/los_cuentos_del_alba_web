@@ -1,0 +1,68 @@
+.boletin {
+  padding: clamp(3.5rem, 8vw, 6rem) var(--gutter);
+  background: rgb(7 6 8 / 0.8);
+}
+
+.boletin__interior {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 2rem clamp(2rem, 6vw, 5rem);
+}
+
+.boletin__titulo {
+  font-size: clamp(1.7rem, 1.1rem + 1.8vw, 2.3rem);
+}
+
+.boletin__cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 36rem;
+  color: var(--pergamino);
+}
+
+.boletin__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.boletin__form label {
+  font-size: 0.95rem;
+  color: var(--ceniza);
+}
+
+.boletin__campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.boletin__campos input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  color: var(--luz);
+  background: var(--noche);
+  border: 1px solid var(--oro-viejo);
+}
+
+.boletin__campos input[aria-invalid="true"] {
+  border-color: var(--carmesi);
+}
+
+.boletin__mensaje {
+  min-height: 1.5em;
+  font-size: 0.95rem;
+}
+
+.boletin__mensaje--error {
+  color: #e59a92;
+}
+
+@media (max-width: 52rem) {
+  .boletin__interior {
+    grid-template-columns: 1fr;
+  }
+}

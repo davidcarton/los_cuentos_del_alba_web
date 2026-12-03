@@ -1,0 +1,62 @@
+.pie {
+  padding: 3rem var(--gutter) 2.5rem;
+  background: var(--noche-hondo);
+  border-top: 1px solid var(--oro-viejo);
+}
+
+.pie__interior {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.5rem 2rem;
+  align-items: center;
+}
+
+.pie__marca {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-family: var(--f-titulo);
+  font-size: 1.2rem;
+}
+
+.pie__marca span {
+  display: block;
+  font-family: var(--f-texto);
+  font-size: 0.85rem;
+  color: var(--ceniza);
+}
+
+.pie__marca .simbolo {
+  height: 3.6rem;
+  filter: brightness(1.35);
+}
+
+.pie__enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.6rem;
+  font-family: var(--f-titulo);
+}
+
+.pie__enlaces a {
+  text-decoration: none;
+  color: var(--ceniza);
+}
+
+.pie__enlaces a:hover {
+  color: var(--oro-claro);
+}
+
+.pie__legal {
+  grid-column: 1 / -1;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgb(138 106 42 / 0.3);
+  font-size: 0.85rem;
+  color: var(--ceniza);
+}
+
+@media (max-width: 40rem) {
+  .pie__interior {
+    grid-template-columns: 1fr;
+  }
+}

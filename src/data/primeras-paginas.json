@@ -1,0 +1,586 @@
+[
+ {
+  "t": "h",
+  "x": "Prólogo"
+ },
+ {
+  "t": "p",
+  "x": "El anciano llevaba un buen rato sentado sobre una roca, con la espalda apoyada en el tronco de un árbol y los ojos puestos en el horizonte sin mirar nada en particular. O quizás mirándolo todo."
+ },
+ {
+  "t": "p",
+  "x": "En la distancia sonaba el ajetreo de un pueblo. El golpe lejano de un portón. El olor a pan recién horneado."
+ },
+ {
+  "t": "p",
+  "x": "Entonces el viento cambió de dirección."
+ },
+ {
+  "t": "p",
+  "x": "No fue un soplo fuerte. Fue apenas un giro, como si el aire hubiera tomado una decisión. El anciano lo sintió en la mejilla antes de pensarlo, y algo en él se asentó, como cuando una pieza lleva tiempo en el sitio equivocado y por fin encuentra el suyo."
+ },
+ {
+  "t": "p",
+  "x": "Cerró los ojos un momento."
+ },
+ {
+  "t": "p",
+  "x": "Los abrió."
+ },
+ {
+  "t": "p",
+  "x": "—Ya era hora —dijo, en voz baja, sin dirigírselo a nadie."
+ },
+ {
+  "t": "p",
+  "x": "Se levantó con el crujido de quien ha pasado demasiados años sentándose en sitios que no eran sillas, se sacudió la túnica con dos palmadas y echó a andar sin mirar atrás."
+ },
+ {
+  "t": "h",
+  "x": "I. El Legado del Viento"
+ },
+ {
+  "t": "p",
+  "x": "El viento corría juguetón entre las copas de los árboles, levantando hojas secas y susurrando secretos que nadie se detenía a escuchar. Para los adultos de Brimholt, aquel bosque era poco más que una fuente de leña y un atajo hacia los campos de cultivo. Para los niños, en cambio, era otro mundo."
+ },
+ {
+  "t": "p",
+  "x": "—¡Si me alcanzas antes de la roca grande, te dejo mi pan de miel! —gritó Ilian, echando a correr entre los troncos."
+ },
+ {
+  "t": "p",
+  "x": "—¡Eso es trampa, has salido antes! —protestó Noa, pero sus pies ya corrían detrás de él, y la risa se le escapaba entre las palabras."
+ },
+ {
+  "t": "p",
+  "x": "Detrás venían Tarek, siempre algo más serio que los demás, y Milen, el más pequeño, que tropezaba con cada raíz, pero jamás reconocía el cansancio. El bosque de Brimholt los conocía bien. Sus pasos habían trazado caminos invisibles entre arbustos y piedras, y las ramas aprendían a apartarse cuando ellos pasaban."
+ },
+ {
+  "t": "p",
+  "x": "—No os alejéis demasiado —les había dicho esa mañana la madre de Noa—. Ya sabéis que el viejo Erdan dice que al norte del bosque hay simas y grietas peligrosas."
+ },
+ {
+  "t": "p",
+  "x": "Noa había asentido muy seria en el umbral de casa. Pero ahora, con el sol filtrándose entre las hojas y el aire oliendo a tierra húmeda, aquellas palabras le parecían lejanas, como un sueño que se deshace al despertar."
+ },
+ {
+  "t": "p",
+  "x": "—¡La roca grande está ahí delante! —jadeó Milen, señalando un saliente gris cubierto de musgo—. ¡Hoy gano yo!"
+ },
+ {
+  "t": "p",
+  "x": "Pero Ilian ya trepaba como una ardilla, aferrándose a raíces y grietas en la piedra."
+ },
+ {
+  "t": "p",
+  "x": "—¡Primero! —proclamó desde lo alto, alzando los brazos como si acabara de conquistar una montaña."
+ },
+ {
+  "t": "p",
+  "x": "Noa llegó resoplando. Tarek se apoyó en el tronco de un roble y los observó con una sombra de sonrisa que no llegó a nacer del todo."
+ },
+ {
+  "t": "p",
+  "x": "—Un día te vas a abrir la cabeza —murmuró."
+ },
+ {
+  "t": "p",
+  "x": "Milen llegó el último, con la cara encendida y el pelo enredado de hojas."
+ },
+ {
+  "t": "p",
+  "x": "—No vale. La próxima vez empezamos todos desde el mismo sitio."
+ },
+ {
+  "t": "p",
+  "x": "—La próxima vez tú cuentas —respondió Ilian—. Así al menos tendrás ventaja."
+ },
+ {
+  "t": "p",
+  "x": "Las risas se perdieron en el susurro del bosque. Fue entonces cuando Noa frunció el ceño."
+ },
+ {
+  "t": "p",
+  "x": "—Y eso... no recuerdo haberlo visto antes."
+ },
+ {
+  "t": "p",
+  "x": "Entre dos grandes bloques de roca, donde el musgo colgaba como cortinas verdes, se abría una grieta estrecha, lo suficientemente ancha para que pasara un niño de lado. No era una entrada trazada ni un sendero conocido. Parecía que la montaña se hubiera partido en silencio hacía mucho tiempo, guardando celosamente lo que había detrás."
+ },
+ {
+  "t": "p",
+  "x": "—Seguro que siempre ha estado ahí —dijo Tarek—. Simplemente no la habíamos visto."
+ },
+ {
+  "t": "p",
+  "x": "—O se ha abierto hoy —susurró Milen, con los ojos muy abiertos—. Como en las historias de los bardos, cuando la tierra decide enseñar sus secretos."
+ },
+ {
+  "t": "p",
+  "x": "Ilian apartó unas hebras de musgo y metió el hombro por el hueco."
+ },
+ {
+  "t": "p",
+  "x": "—Hay espacio. No huele raro. Solo a piedra y tierra."
+ },
+ {
+  "t": "p",
+  "x": "—No deberíamos —objetó Tarek—. Dijeron que no fuéramos hacia el norte."
+ },
+ {
+  "t": "p",
+  "x": "—No sabemos si esto es el norte —replicó Ilian—. Y aunque lo fuera... ¿no te da curiosidad? Siempre pones cara de viejo, pero la curiosidad se te nota en los ojos."
+ },
+ {
+  "t": "p",
+  "x": "Noa se acercó también. Del interior salía una corriente de aire frío, más fría que el resto del bosque, como si al otro lado hubiera un lugar que no conociera el calor del día."
+ },
+ {
+  "t": "p",
+  "x": "—Si entramos —dijo en voz baja—, entramos juntos. Y si vemos algo raro, volvemos."
+ },
+ {
+  "t": "p",
+  "x": "—Juntos —repitió Milen, tragando saliva."
+ },
+ {
+  "t": "p",
+  "x": "Tarek vaciló un segundo más. Luego suspiró."
+ },
+ {
+  "t": "p",
+  "x": "—Está bien. Pero solo un poco. Y si nos riñen, digo que fue idea de Ilian."
+ },
+ {
+  "t": "p",
+  "x": "—Eso ya lo suponía —sonrió Ilian, encogiéndose de hombros."
+ },
+ {
+  "t": "p",
+  "x": "Pasaron de uno en uno. La roca rozaba sus hombros y sus espaldas, y durante unos pasos solo hubo piedra, oscuridad y el eco débil de su propia respiración. El sonido del bosque quedó atrás, como si alguien hubiera cerrado una puerta invisible."
+ },
+ {
+  "t": "p",
+  "x": "Entonces la presión desapareció."
+ },
+ {
+  "t": "p",
+  "x": "—Oh... —escapó de los labios de Noa."
+ },
+ {
+  "t": "p",
+  "x": "El pasadizo se abría en un desfiladero amplio, encajado entre paredes de roca que ascendían hacia el cielo. Por la franja abierta en lo alto descendían rayos dorados que iluminaban la hierba alta y los arbustos que habían crecido en aquel lugar oculto durante quién sabe cuánto tiempo. Era como un valle pequeño atrapado entre montañas, donde el viento apenas llegaba, pero la luz sí."
+ },
+ {
+  "t": "p",
+  "x": "Y allí, entre la hierba y el musgo, estaban las estatuas."
+ },
+ {
+  "t": "p",
+  "x": "La primera que vieron yacía tumbada de lado, rota por la mitad. El torso de un caballero separado de las piernas, la piedra cubierta de grietas y enredaderas. Más adelante, otra figura parecía estar de rodillas con la cabeza caída, como si hubiera exhalado su último aliento mirando el suelo. Había brazos sin cuerpo, fragmentos de escudos, restos de capas talladas en piedra, heridas por el tiempo."
+ },
+ {
+  "t": "p",
+  "x": "—¿Qué es este lugar? —susurró Milen, aferrándose a la manga de Noa."
+ },
+ {
+  "t": "p",
+  "x": "—¿Un cementerio de héroes como en los cuentos? —murmuró Ilian, con los ojos muy abiertos."
+ },
+ {
+  "t": "p",
+  "x": "Tarek avanzó despacio, como si temiera romper algo con solo respirar. El silencio allí dentro era distinto. No era el silencio del bosque ni el del sueño. Era un silencio que parecía escuchar."
+ },
+ {
+  "t": "p",
+  "x": "Siguieron caminando, bordeando las estatuas caídas. Algunas tenían rostros tan gastados que era imposible distinguir si habían sido hombres o mujeres. Otras conservaban todavía la forma de sus ojos, de sus manos, de sus armas convertidas en mera sombra de piedra."
+ },
+ {
+  "t": "p",
+  "x": "—Mirad —dijo Noa de repente—. Allí."
+ },
+ {
+  "t": "p",
+  "x": "Al fondo del valle, donde la roca formaba una pared curva, se alzaban tres figuras de pie. Más altas. Mejor conservadas que las demás. El musgo las cubría en parte y la lluvia las había desgastado, pero algo en ellas seguía siendo distinto, como si el tiempo hubiera decidido respetarlas más."
+ },
+ {
+  "t": "p",
+  "x": "La primera era la de un caballero de porte imponente, con la espalda recta y la cabeza descubierta. El tiempo había borrado los rasgos de su rostro, pero todavía se intuía la firmeza en la mandíbula y la forma decidida en que sujetaba una gran espada apoyada frente a él, con la punta tocando el suelo. Su armadura estaba tallada con gran detalle: placas amplias, hombros fuertes, una capa de piedra que caía rígida a su espalda."
+ },
+ {
+  "t": "p",
+  "x": "La segunda figura, junto a él, parecía más ligera. Una mujer, también erguida, con túnica y piezas de armadura que sugerían protección sin perder elegancia. Sus manos estaban ligeramente levantadas, como si sostuviera algo invisible, y el tallado de su rostro, aunque desgastado, dejaba adivinar una expresión serena. El cabello de piedra caía en ondas sobre los hombros; el musgo no había logrado ocultarlo del todo."
+ },
+ {
+  "t": "p",
+  "x": "—Parecen... diferentes —dijo Noa en voz baja."
+ },
+ {
+  "t": "p",
+  "x": "—Como si estuvieran despiertos —añadió Milen."
+ },
+ {
+  "t": "p",
+  "x": "Entre las dos figuras, ligeramente por detrás, se alzaba una tercera estatua. No llevaba armadura, sino una túnica larga ceñida por un cinturón sencillo. La barba de piedra le caía sobre el pecho, y los ojos, apenas dos hendiduras desgastadas, parecían mirar muy lejos. En sus manos sostenía un bastón tallado como el de los magos de las historias. El extremo del bastón se abría en una forma que sugería una llama, y sobre esa llama esculpida, el sol que se colaba desde arriba parecía concentrarse de una manera extraña, como si un punto de luz insistiera en brillar con más fuerza justo allí."
+ },
+ {
+  "t": "p",
+  "x": "—¿Veis eso? —preguntó Ilian, entre fascinado e inquieto."
+ },
+ {
+  "t": "p",
+  "x": "—Debe ser cosa del sol —dijo Tarek, sin demasiada convicción."
+ },
+ {
+  "t": "p",
+  "x": "—Seguro que fueron héroes —susurró Milen—. Igual que en las historias que cuenta mi abuelo."
+ },
+ {
+  "t": "p",
+  "x": "Noa frunció el ceño."
+ },
+ {
+  "t": "p",
+  "x": "—Pero aquí no se habla de caballeros así. En Brimholt nadie menciona un lugar como este."
+ },
+ {
+  "t": "p",
+  "x": "—Quizá no quieren que lo sepamos —dijo Ilian, sin apartar la vista de las estatuas."
+ },
+ {
+  "t": "p",
+  "x": "—O quizá se han olvidado —añadió Tarek."
+ },
+ {
+  "t": "p",
+  "x": "Entonces una voz habló detrás de ellos."
+ },
+ {
+  "t": "p",
+  "x": "—Eso suele pasarle al mundo —dijo la voz, tranquila, con un tono entre cansado y divertido—. Olvidar lo importante... y recordar solo lo que hace ruido."
+ },
+ {
+  "t": "p",
+  "x": "Los cuatro se giraron al mismo tiempo, sobresaltados."
+ },
+ {
+  "t": "p",
+  "x": "A unos pasos de distancia, sentado sobre una roca baja, había un anciano al que ninguno había visto al entrar. No habían oído pasos, ni crujidos, ni el roce de la tela contra la piedra. Simplemente, estaba allí."
+ },
+ {
+  "t": "p",
+  "x": "Llevaba una túnica sencilla de color pardo, remendada en algunos puntos. La barba, blanca y larga, le caía desordenada sobre el pecho, y el cabello, también blanco, le enmarcaba el rostro como una nube despeinada. Sus ojos, sin embargo, eran claros y vivos, con un brillo extraño, como el de las brasas que aún guardan calor bajo la ceniza."
+ },
+ {
+  "t": "p",
+  "x": "Entre las manos sostenía un bastón de madera, tosco, sin adornos, con la corteza aún adherida en algunos tramos, como si lo hubiese recogido del suelo por el camino. El bastón de alguien que recorre senderos poco transitados."
+ },
+ {
+  "t": "p",
+  "x": "—¿Quién... quién eres? —preguntó Tarek, dando un paso al frente, poniéndose instintivamente entre el anciano y los demás."
+ },
+ {
+  "t": "p",
+  "x": "El hombre inclinó la cabeza y lo observó con una leve sonrisa."
+ },
+ {
+  "t": "p",
+  "x": "—Un viejo que se cansa de vez en cuando y necesita sentarse —respondió—. Eso, y poco más."
+ },
+ {
+  "t": "p",
+  "x": "—¿Vives aquí? —preguntó Ilian, desconfiado pero curioso."
+ },
+ {
+  "t": "p",
+  "x": "—He vivido en muchos sitios —dijo el anciano—. Lo suficiente para saber que los lugares importantes no siempre salen en los mapas... y que los niños curiosos siempre acaban encontrándolos."
+ },
+ {
+  "t": "p",
+  "x": "Sus ojos se posaron en cada uno de ellos, uno por uno. No con dureza, sino con esa atención que incomoda a los jóvenes, porque da la sensación de ver más de lo que debería."
+ },
+ {
+  "t": "p",
+  "x": "—No veníamos a hacer travesuras —se apresuró a decir Noa—. Solo encontramos el paso. Nadie nos dijo que no se pudiera venir."
+ },
+ {
+  "t": "p",
+  "x": "—Tranquila —replicó el anciano, alzando una mano arrugada—. Las piedras no se quejan de que las miren. Y estos... —miró hacia las tres grandes estatuas— ...se alegran de que, de vez en cuando, alguien recuerde que existieron."
+ },
+ {
+  "t": "p",
+  "x": "Milen lo miraba casi sin parpadear."
+ },
+ {
+  "t": "p",
+  "x": "—¿Quiénes eran? —preguntó al fin—. ¿Fueron... de verdad?"
+ },
+ {
+  "t": "p",
+  "x": "El anciano ladeó la cabeza, como si sopesara el peso de la pregunta. Luego soltó un suspiro lento."
+ },
+ {
+  "t": "p",
+  "x": "—«Fueron de verdad» es una forma pobre de decirlo —respondió—. Algunos dirían que fueron solo leyendas o incluso exageraciones. Otros, que fueron demasiado reales como para ser comprendidos. Pero sí, existieron. Cada cicatriz en esta piedra fue un día de su vida."
+ },
+ {
+  "t": "p",
+  "x": "Hubo un breve silencio. El aire parecía haberse vuelto más denso, como si también escuchara."
+ },
+ {
+  "t": "p",
+  "x": "—¿Y por qué nadie habla de ellos en el pueblo? —intervino Ilian, cruzándose de brazos—. Tenemos historias sobre héroes que nunca han pisado estos bosques, pero de estos... nada."
+ },
+ {
+  "t": "p",
+  "x": "El anciano sonrió con cierta melancolía."
+ },
+ {
+  "t": "p",
+  "x": "—Porque la memoria del mundo es caprichosa —dijo—. A veces olvida a quienes lucharon sin buscar gloria, y en su lugar, guarda los nombres de quienes solo lo hicieron por vanidad."
+ },
+ {
+  "t": "p",
+  "x": "Sus ojos se detuvieron en la estatua del caballero de la espada y luego en la de la mujer a su lado."
+ },
+ {
+  "t": "p",
+  "x": "—Hubo un tiempo en que sus nombres se susurraban con esperanza —añadió—. Hubo canciones, relatos, promesas. Hubo quienes se levantaron cada mañana acordándose de ellos. Pero las generaciones pasan... y el viento se lleva las voces si nadie las mantiene."
+ },
+ {
+  "t": "p",
+  "x": "—¿Y tú eres quien las mantiene? —preguntó Tarek, sin apartar la vista del anciano."
+ },
+ {
+  "t": "p",
+  "x": "—Alguien tiene que hacerlo —dijo el hombre—. No porque ellos lo necesiten... sino porque vosotros sí."
+ },
+ {
+  "t": "p",
+  "x": "Noa dio un paso adelante, mirando de reojo las estatuas."
+ },
+ {
+  "t": "p",
+  "x": "—¿Fueron caballeros? —preguntó—. ¿Como los de los cuentos?"
+ },
+ {
+  "t": "p",
+  "x": "—Más que caballeros —respondió el anciano—. Pero eso lo entenderíais mejor si conocierais la historia completa."
+ },
+ {
+  "t": "p",
+  "x": "Una brisa recorrió el desfiladero, moviendo suavemente el pelo de los niños y las hebras de musgo en las estatuas. Durante un instante, pareció que las figuras de piedra respiraban."
+ },
+ {
+  "t": "p",
+  "x": "Milen tragó saliva."
+ },
+ {
+  "t": "p",
+  "x": "—¿De verdad existieron? —insistió en voz baja—. ¿Tuvieron nombres?"
+ },
+ {
+  "t": "p",
+  "x": "El anciano clavó su bastón en la tierra, despacio, como si marcara un inicio."
+ },
+ {
+  "t": "p",
+  "x": "—Tuvieron nombres —afirmó—. Y tuvieron un propósito. Fueron llamados de muchas formas, pero hubo una que el tiempo casi ha borrado..."
+ },
+ {
+  "t": "p",
+  "x": "Hizo una pausa. Sus ojos, por un instante, se perdieron más allá de las montañas que se alzaban sobre ellos, como si mirara algo que los niños no podían ver."
+ },
+ {
+  "t": "p",
+  "x": "—Guardianes del Alba —dijo al fin, con voz suave."
+ },
+ {
+  "t": "p",
+  "x": "Los cuatro se miraron. Aquellas palabras tenían algo de música antigua, de promesa lejana."
+ },
+ {
+  "t": "p",
+  "x": "—Guardianes... del Alba —repitió Noa en un murmullo, probando el peso del nombre."
+ },
+ {
+  "t": "p",
+  "x": "—Su historia no empezó en este valle —continuó el anciano—. Ni en piedra, ni en leyendas. Empezó cuando el mundo estuvo a punto de rendirse... y alguien decidió no hacerlo."
+ },
+ {
+  "t": "p",
+  "x": "Ilian, que hasta entonces intentaba mantenerse firme, dio un paso más cerca."
+ },
+ {
+  "t": "p",
+  "x": "—¿Nos la contarás? —preguntó—. ¿La historia?"
+ },
+ {
+  "t": "p",
+  "x": "El anciano los miró a los cuatro. Había algo tierno en su mirada, una especie de cariño anticipado, como si ya los conociera de antes. Una chispa de humor cruzó sus ojos."
+ },
+ {
+  "t": "p",
+  "x": "—Vaya pregunta... —murmuró—. Encontráis un lugar que lleva años esperando oídos nuevos, despertáis a viejas piedras con vuestras pisadas... y encima dudáis de si habrá historia."
+ },
+ {
+  "t": "p",
+  "x": "Se levantó despacio de la roca y se acercó unos pasos a las estatuas del fondo, sin darles la espalda a los niños."
+ },
+ {
+  "t": "p",
+  "x": "—Acercaos —dijo entonces, con una calma que hizo que incluso el viento pareciera detenerse—. Pero antes de contaros quiénes fueron... tenéis que saber de dónde viene todo esto. Porque ninguna historia tiene sentido si no conocéis su principio."
+ },
+ {
+  "t": "p",
+  "x": "Los cuatro se sentaron en la hierba frente a él. El anciano se acomodó en una piedra, apoyó el bastón en la tierra y miró el cielo un momento, como quien busca por dónde empezar algo que no tiene principio fácil."
+ },
+ {
+  "t": "p",
+  "x": "—Antes de este mundo —dijo al fin—, antes de estas montañas y estos árboles y este viento que nos mueve el pelo, existía una Luz. No como la del sol, que se apaga cada noche. Una Luz que existía porque sí, sin que nadie la hubiera encendido ni pudiera apagarla."
+ },
+ {
+  "t": "p",
+  "x": "—¿Hablas de Aurion? —preguntó Tarek."
+ },
+ {
+  "t": "p",
+  "x": "—Sí, Aurion —dijo el anciano—. Así lo llaman quienes saben de él. Y Aurion no estaba solo porque lo necesitara. Estaba solo porque todavía no había decidido compartirse."
+ },
+ {
+  "t": "p",
+  "x": "—¿Compartirse? —preguntó Noa."
+ },
+ {
+  "t": "p",
+  "x": "—Sí, decidió compartir su luz —asintió el anciano—. No por necesidad, sino por algo más antiguo y profundo. Y de esa decisión nacieron otras luces, más pequeñas pero vivas, cada una con su propio carácter. Unas traían valor, otras sabiduría, otras esperanza. Eran parte de él, pero también eran ellas mismas."
+ },
+ {
+  "t": "p",
+  "x": "Tarek lo miraba con atención y no perdía detalle."
+ },
+ {
+  "t": "p",
+  "x": "—¿Y construyeron el mundo?"
+ },
+ {
+  "t": "p",
+  "x": "—Lo tejieron —dijo el anciano, con esa diferencia que para él importaba—. Como se teje algo que va a durar, con paciencia y con cuidado."
+ },
+ {
+  "t": "p",
+  "x": "Hubo un pequeño silencio."
+ },
+ {
+  "t": "p",
+  "x": "—¿Entonces qué salió mal? —preguntó Ilian, porque él siempre llegaba antes a ese tipo de preguntas."
+ },
+ {
+  "t": "p",
+  "x": "El anciano lo miró con un gesto más de reconocimiento que de sorpresa."
+ },
+ {
+  "t": "p",
+  "x": "—Una de esas luces —dijo despacio— miraba a Aurion y veía todo lo que ella no era. No con odio. Lo miraba con un anhelo tan grande que terminó por consumirla. Quería ser más de lo que era. Quería ser la fuente en lugar del río. —Hizo una pausa—. Y cuando el anhelo ocupa todo el espacio que hay dentro de alguien, no queda sitio para nada más y al final eso se transforma en envidia."
+ },
+ {
+  "t": "p",
+  "x": "Milen se abrazó las rodillas sin darse cuenta."
+ },
+ {
+  "t": "p",
+  "x": "—¿Y qué pasó?"
+ },
+ {
+  "t": "p",
+  "x": "—Su luz se torció —dijo el anciano—. No de golpe. Despacio, como todo lo que tarda en romperse. Y cuando por fin cedió, lo que quedó ya no era luz. Era la ausencia de ella. Su nombre era Umbren, pero como todo lo que traía era ausencia, las razas de Terra Oblita la llamaron la Sombra."
+ },
+ {
+  "t": "p",
+  "x": "El valle pareció enfriarse un grado. Los cuatro niños estaban completamente quietos."
+ },
+ {
+  "t": "p",
+  "x": "—¿Y sigue…? —susurró Noa sin poder terminar la pregunta."
+ },
+ {
+  "t": "p",
+  "x": "—Sigue —dijo el anciano, sin suavizarlo—. La Sombra no puede destruirse: Aurion la creó y es una parte de él, aunque retorcida. Pero tampoco puede ganar, porque lo que torció no era suyo para empezar. —Miró las estatuas del fondo—. Y por eso hubo quienes decidieron plantar cara. No para destruirla. Para contenerla. Para que no se extendiera hasta apagar todo lo demás."
+ },
+ {
+  "t": "p",
+  "x": "Ilian miraba la estatua del caballero."
+ },
+ {
+  "t": "p",
+  "x": "—¿Ellos? —dijo."
+ },
+ {
+  "t": "p",
+  "x": "—Ellos —confirmó el anciano."
+ },
+ {
+  "t": "p",
+  "x": "Hubo un silencio largo. El sol había empezado a bajar, y la luz en el valle tenía ese tono dorado y oblicuo de las tardes que se acaban."
+ },
+ {
+  "t": "p",
+  "x": "—¿Y nosotros? —preguntó Tarek de pronto—. ¿Por qué nos cuentas esto a nosotros?"
+ },
+ {
+  "t": "p",
+  "x": "El anciano los miró durante un momento con esa expresión que nunca terminaba de decir todo lo que veía."
+ },
+ {
+  "t": "p",
+  "x": "—Porque alguien tiene que escucharlo —dijo—. Y vosotros encontrasteis el camino solos."
+ },
+ {
+  "t": "p",
+  "x": "Se levantó despacio, apoyándose en el bastón, con el esfuerzo tranquilo de quien sabe que el cuerpo pide su parte."
+ },
+ {
+  "t": "p",
+  "x": "—Mañana —dijo— os hablaré de un muchacho del norte. Un muchacho que, como vosotros, todavía no sabía lo que llevaba dentro. Él es el principio de lo que estas piedras recuerdan."
+ },
+ {
+  "t": "p",
+  "x": "—¿Cómo se llama? —preguntó Milen."
+ },
+ {
+  "t": "p",
+  "x": "El anciano sonrió, y en esa sonrisa había algo que los cuatro sintieron sin poder nombrarlo."
+ },
+ {
+  "t": "p",
+  "x": "—Mañana —repitió."
+ },
+ {
+  "t": "p",
+  "x": "—¡Eso no es justo! —protestó Milen."
+ },
+ {
+  "t": "p",
+  "x": "—No —admitió el anciano—. Pero la paciencia es una gran virtud que hay que trabajar. Ahora id a casa. El sol se está poniendo y vuestras madres se preguntarán dónde estáis."
+ },
+ {
+  "t": "p",
+  "x": "—¿Cómo sabes que tengo madre? —dijo Noa, frunciendo el ceño."
+ },
+ {
+  "t": "p",
+  "x": "El anciano ya caminaba hacia las rocas del fondo."
+ },
+ {
+  "t": "p",
+  "x": "—Todo el mundo tiene madre —respondió sin girarse, en tono burlón—. Mañana, aquí mismo, después del desayuno. —Levantó un dedo con exagerada solemnidad—. Ah, traed galletas de miel de la dulce Sirene. No me dejéis sin ellas... o será una tragedia mayor que la caída de Umbren."
+ },
+ {
+  "t": "p",
+  "x": "Y desapareció caminando tranquilamente por un recodo entre las rocas, dejando solo el eco del viento y el silencio del valle, mientras los niños permanecían inmóviles y la luz del día se tornaba en color naranja y dorado."
+ },
+ {
+  "t": "p",
+  "x": "Los cuatro tardaron un rato en moverse. Luego, sin ponerse de acuerdo, cruzaron la grieta en silencio y bajaron hacia Brimholt casi corriendo, como si la noche pudiera alcanzarlos antes de llegar. Ninguno dijo nada en todo el camino. Pero aquella noche, en cuatro casas distintas, cuatro niños tardaron mucho en dormirse."
+ }
+]

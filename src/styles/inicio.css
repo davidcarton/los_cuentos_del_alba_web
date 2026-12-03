@@ -1,0 +1,76 @@
+.leyenda {
+  background:
+    radial-gradient(60% 80% at 50% 50%, rgb(217 167 67 / 0.08), transparent 70%);
+}
+
+.leyenda__marco {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.8rem;
+  max-width: 50rem;
+  padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 6vw, 4.5rem);
+  text-align: center;
+}
+
+.leyenda__texto {
+  font-size: clamp(1.25rem, 1.05rem + 1vw, 1.65rem);
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--pergamino);
+}
+
+.leyenda__texto--menor {
+  font-size: 1.05rem;
+  font-style: normal;
+  color: var(--ceniza);
+}
+
+.ediciones {
+  background: rgb(23 20 27 / 0.62);
+  border-block: 1px solid rgb(138 106 42 / 0.4);
+}
+
+.ediciones__interior {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.2rem;
+  text-align: center;
+}
+
+.ediciones__lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 46rem;
+  text-align: left;
+}
+
+.ediciones__lista li {
+  padding: 1.4rem 1.6rem;
+  border: 1px solid rgb(138 106 42 / 0.55);
+  background: var(--noche);
+}
+
+.ediciones__lista h3 {
+  margin-bottom: 0.4rem;
+  font-size: 1.4rem;
+  color: var(--oro-claro);
+}
+
+.ediciones__lista p {
+  color: var(--ceniza);
+  font-size: 1rem;
+}
+
+.ediciones .compra {
+  justify-content: center;
+}
+
+@media (max-width: 40rem) {
+  .ediciones__lista {
+    grid-template-columns: 1fr;
+  }
+}
